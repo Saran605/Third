@@ -27,10 +27,12 @@ const HomePage = () => {
 
 
 
-    return (
+
+    return primaryData.length === 0 ? 
+    (<div><h1>Loading...............</h1></div>) : (
         <div>
             <h1 >React Is a Single Page Application</h1>
-            <div>
+            <div className="grid grid-cols-6 gap-4">
                 {primaryData.map((val) => <Card key={val.info.id} data={val}/>)}
             </div>
         </div>

@@ -4,6 +4,7 @@ import HomePage from "./components/HomePage";
 import Navbar from "./components/Navbar";
 import {createBrowserRouter, RouterProvider, Outlet} from "react-router";
 import { About } from "./components/About/About";
+import SingleProductPage from "./components/Products/SingleProductPage";
 
 const App = () => {
 
@@ -30,6 +31,10 @@ const router = createBrowserRouter([
             {
                 path: "/",
                 element: <HomePage/>
+            },
+            {
+                path: "/product/:productId",
+                element: <SingleProductPage/>
             }
         ]
     }
